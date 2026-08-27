@@ -1,0 +1,24 @@
+# DeepSeek-Ollama 本地知识库 - 依赖包
+
+# Web 框架
+fastapi==0.115.6
+uvicorn[standard]==0.34.0
+python-multipart==0.0.20
+
+# HTTP 客户端（用于 Ollama API）
+requests==2.32.3
+httpx==0.28.1
+
+# 向量数据库
+chromadb==0.5.23
+
+# 文档处理
+PyPDF2==3.0.1
+python-docx==1.1.2
+beautifulsoup4==4.12.3
+html2text==2024.2.26
+
+# 工具库
+python-dotenv==1.0.1
+tqdm==4.67.1
+numpy>=1.24.0
